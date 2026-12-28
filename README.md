@@ -1,117 +1,57 @@
-## 🚀 Olá! Seja Bem-vindo! 👨‍💻
+<a href="https://www.maikons.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m4ik-crtl/m4ik-crtl/main/assets/hero-pt-dark.svg"><img src="https://raw.githubusercontent.com/m4ik-crtl/m4ik-crtl/main/assets/hero-pt-light.svg" width="840" alt="Maikon Silva, Analista de Dados e Automação"></picture></a>
+<a href="https://www.maikons.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m4ik-crtl/m4ik-crtl/main/assets/ticker-dark.svg"><img src="https://raw.githubusercontent.com/m4ik-crtl/m4ik-crtl/main/assets/ticker-light.svg" width="840" alt="Python, SQL, n8n, RAG, Databricks, PySpark, Odoo, Power BI, Tableau, Pinecone, LangSmith, Docker"></picture></a>
 
-<p align="justify">
-Eu sou o Maikon, um profissional de tecnologia apaixonado por automação e dados! 💻🎯 Com formação em Análise e Desenvolvimento de Sistemas, recém-formado no Bootcamp de <strong>Análise de Dados</strong> da TripleTen e <strong>atualmente cursando Ciência de Dados com IA na FIAP</strong>, meu foco é combinar essas habilidades para transformar desafios em soluções inovadoras e orientadas a dados. 🔧🔍
-</p>
+Transformo processos manuais em sistemas que operam sozinhos: pipelines de dados, dashboards que se atualizam e IA aplicada a problemas reais de negócio.
 
----
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-maikons.com-0B7A4B?style=for-the-badge)](https://www.maikons.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-maikon--silva-0B7A4B?style=for-the-badge)](https://www.linkedin.com/in/maikon-silva-457b98181/)
+[![E-mail](https://img.shields.io/badge/E--mail-maikon.silva%40maikons.com-0B7A4B?style=for-the-badge)](mailto:maikon.silva@maikons.com)
 
-### 💥 Habilidades Técnicas
+🇧🇷 Português · [🇬🇧 English](https://github.com/m4ik-crtl/m4ik-crtl/blob/main/README.en.md)
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📊 Análise de Dados e Automação</h4>
-      <ul>
-        <li><b>Python:</b> Utilizando bibliotecas como Pandas, NumPy e Matplotlib para análise, manipulação e visualização de dados.</li>
-        <li><b>Power BI:</b> Transformando dados brutos em dashboards interativos e insights acionáveis.</li>
-        <li><b>Excel & Power Query:</b> Otimizando processos e automatizando tarefas complexas para extração e tratamento de dados.</li>
-        <li><b>SQL:</b> Consultando e gerenciando bancos de dados para extrair informações essenciais.</li>
-        <li><b>API:</b> Integrando sistemas e automatizando o fluxo de informações entre diferentes plataformas.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🚀 Desenvolvimento Web</h4>
-      <ul>
-        <li><b>HTML:</b> Construindo a base da web com semântica e eficiência.</li>
-        <li><b>CSS:</b> Estilizando interfaces atraentes e responsivas.</li>
-        <li><b>JavaScript:</b> Adicionando interatividade e dinamismo a aplicações web.</li>
-      </ul>
-      <hr>
-      <h4>🛠️ Outras Habilidades Técnicas</h4>
-      <ul>
-        <li>💡 <b>API calls</b>, <b>HTTP Requests</b>, <b>JSON</b>, <b>Webhook</b></li>
-        <li>🤖 <b>Machine Learning</b>, <b>RAG (Retrieval-Augmented Generation)</b>, <b>Vectorização (scikit-learn)</b></li>
-        <li>🔄 <b>Automation</b>, <b>Pagination</b>, <b>Regex</b>, <b>Regular Expressions</b></li>
-        <li>🗃️ <b>Data Structures</b>, <b>Data Store</b>, <b>Date Manipulation</b>, <b>Functions</b>, <b>Error Handling</b></li>
-        <li>🔗 <b>Data Mapping</b>, <b>Data Recording</b>, <b>Database Development</b>, <b>Programming Control Structures</b></li>
-        <li>🛠️ <b>No-code</b>, <b>URL query</b>, <b>Aggregator</b>, <b>map()</b>, <b>get()</b></li>
-      </ul>
-    </td>
-  </tr>
-</table>
+### Agora
 
----
+- Trabalho com dashboards, integrações via API e automações em **n8n**, levando MVPs até o time de desenvolvimento.
+- Curso a pós **AI Scientist (Ciência de Dados com IA)** na FIAP.
+- Estudo **React** reconstruindo o meu próprio portfólio.
 
-### 🔥 Tecnologias e Ferramentas
+### Um assistente que conhece o meu trabalho
 
-<div align="center">
-  
-  <h4>📊 Dados & Analytics</h4>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=Power%20BI&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white" alt="Tableau" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
+O [maikons.ai](https://www.maikons.com) fica no meu portfólio e responde sobre minha carreira e meus projetos com base em fontes reais, em português ou inglês.
 
-  <br><br>
+<a href="https://www.maikons.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m4ik-crtl/m4ik-crtl/main/assets/maikons-ai-pt-dark.svg"><img src="https://raw.githubusercontent.com/m4ik-crtl/m4ik-crtl/main/assets/maikons-ai-pt-light.svg" width="840" alt="Fluxo do maikons.ai: pergunta, guardrails no n8n, agente Gemini com busca no Pinecone e resposta com fontes."></picture></a>
 
-  <h4>🤖 Automação & Integração</h4>
-  <img src="https://img.shields.io/badge/Make-5C3EE8?style=for-the-badge&logo=make&logoColor=white" alt="Make" />
-  <img src="https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/API_Rest-000000?style=for-the-badge&logo=json&logoColor=white" alt="API" />
+### Projetos
 
-  <br><br>
+Clique em um card para abrir o projeto.
 
-  <h4>💻 Desenvolvimento Web</h4>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+<a href="https://github.com/m4ik-crtl/voice-of-customer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m4ik-crtl/m4ik-crtl/main/assets/voc-pt-dark.svg"><img src="https://raw.githubusercontent.com/m4ik-crtl/m4ik-crtl/main/assets/voc-pt-light.svg" width="412" alt="Voice of Customer: analista virtual com RAG sobre 40.518 avaliações. nDCG@10 de 0,91, contra 0,77 da busca vetorial."></picture></a>
+<a href="https://github.com/m4ik-crtl/agents_router"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m4ik-crtl/m4ik-crtl/main/assets/agents-pt-dark.svg"><img src="https://raw.githubusercontent.com/m4ik-crtl/m4ik-crtl/main/assets/agents-pt-light.svg" width="412" alt="Agents Router: atendimento multiagente com guardrails, escalonamento humano e 71 testes."></picture></a>
+<a href="https://github.com/m4ik-crtl/Pos-tech--Fase-2-Pipeline-hibrida-de-alfabetizacao"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m4ik-crtl/m4ik-crtl/main/assets/pipeline-pt-dark.svg"><img src="https://raw.githubusercontent.com/m4ik-crtl/m4ik-crtl/main/assets/pipeline-pt-light.svg" width="412" alt="Pipeline híbrida: batch e streaming nas camadas bronze, silver e gold, com contratos de qualidade."></picture></a>
+<a href="https://github.com/m4ik-crtl/m4ik-crtl-Machine-Learning-Tech-Challenge-Fase-3"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m4ik-crtl/m4ik-crtl/main/assets/literacy-pt-dark.svg"><img src="https://raw.githubusercontent.com/m4ik-crtl/m4ik-crtl/main/assets/literacy-pt-light.svg" width="412" alt="Predição de alfabetização: treino em 2023 e 2024, teste em 2025, ROC-AUC de 0,70."></picture></a>
+<a href="https://github.com/m4ik-crtl/NPS_Preditivo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m4ik-crtl/m4ik-crtl/main/assets/nps-pt-dark.svg"><img src="https://raw.githubusercontent.com/m4ik-crtl/m4ik-crtl/main/assets/nps-pt-light.svg" width="412" alt="NPS Preditivo: aponta futuros detratores antes da pesquisa. ROC-AUC de 0,877."></picture></a>
+<a href="https://sheets.maikons.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m4ik-crtl/m4ik-crtl/main/assets/sheets-pt-dark.svg"><img src="https://raw.githubusercontent.com/m4ik-crtl/m4ik-crtl/main/assets/sheets-pt-light.svg" width="412" alt="sheets.maikons.com: loja de planilhas com venda e entrega automáticas."></picture></a>
 
-</div>
+<details>
+<summary><b>Stack completa</b></summary>
+
+| | |
+|---|---|
+| **Dados** | Python · SQL · Pandas · PySpark · PostgreSQL · Databricks |
+| **IA aplicada** | RAG · LLMs · Gemini · Pinecone · FAISS · LangChain · LangSmith · scikit-learn |
+| **Automação** | n8n · Make · Odoo · APIs REST · webhooks · Apps Script |
+| **BI** | Power BI · Tableau · Looker Studio · Excel/VBA |
+| **Web e infra** | JavaScript · HTML · CSS · Git · Docker · React (em curso) |
+
+</details>
+
+### Formação e certificações
+
+- **Pós-graduação AI Scientist**, FIAP (cursando)
+- **Análise e Desenvolvimento de Sistemas**, UNICID
+- **Bootcamp de Análise de Dados**, TripleTen
+- [Make Advanced](https://www.credly.com/badges/d281aa5f-309d-40ee-bcd4-cf9abd6a567c) · [LangSmith Essentials](https://academy.langchain.com/certificates/u58m5yv0nt) · [SQL, HackerRank](https://www.hackerrank.com/certificates/97092b90a07d) · [Inglês B2, EF SET](https://cert.efset.org/en/gc2twG) · Odoo Functional · [mais no Credly](https://www.credly.com/users/maikon-silva)
 
 ---
 
-### 📈 Meu GitHub em Ação
-<p align="center">
-  <i>Acompanhe minhas estatísticas e veja minha jornada como desenvolvedor! 🌱</i><br><br>
-  <a href="https://github.com/m4ik-crtl">
-    <img height="160em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=m4ik-crtl&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-    <img height="160em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=m4ik-crtl&layout=compact&langs_count=8&theme=dark" alt="Top Languages"/>
-  </a>
-</p>
-
----
-
-<table width="100%">
-  <tr>
-    <td width="60%" valign="top">
-      <h3>🏅 Certificações e Habilidades Adicionais</h3>
-      <p align="justify">Minha jornada de aprendizado contínuo é validada por diversas certificações, com destaque para a recente conclusão do <strong>Bootcamp de Análise de Dados da TripleTen</strong>.</p>
-      <p>Você pode conferir todas as minhas conquistas em <b>Automação</b>, <b>API</b>, <b>Error Handling</b> e mais <a href="https://www.credly.com/users/maikon-silva">aqui no meu perfil Credly</a>.</p>
-    </td>
-    <td width="40%" valign="top">
-      <h3>😄 Curiosidades</h3>
-      <ul>
-        <li>Café é meu combustível oficial ☕</li>
-        <li>Já criei automações que economizaram <b>semanas</b> de trabalho manual.</li>
-        <li>Minha playlist de programação vai de Taylor Swift a rock pesado :)</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-### 📧 Vamos Conversar?
-<p align="center">
-  <a href="mailto:mcharles784@gmail.com" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-  <a href="mailto:maikon.fdasilva@outlook.com" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Outlook">
-  </a>
-  <a href="https://www.linkedin.com/in/maikon-silva-457b98181/" target="_blank" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</p>
+Movido a café ☕ e a uma playlist que vai de Taylor Swift a rock pesado. Quer conversar? [Pergunte ao maikons.ai](https://www.maikons.com) ou [me escreva](mailto:maikon.silva@maikons.com).
